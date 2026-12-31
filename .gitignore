@@ -69,3 +69,4 @@ firebase-adminsdk*.json
 !package.json
 !tsconfig.json
 !google-services.json
+!.env.example
